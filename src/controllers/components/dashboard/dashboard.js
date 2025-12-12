@@ -35,7 +35,7 @@ const sampleDestinations = [
     name: "Uttarakhand",
     subtitle: "Land of the Gods",
     price: "₹8500",
-    image: "https://images.unsplash.com/photo-1575470524266-3f1df1cf74e8?auto=format&fit=crop&w=1200&q=80"
+    image: "https://images.unsplash.com/photo-1575470524266-3f1df1cf74e8?auto=format&fit=crop&w=1200&q=80   "
   }
 ];
 
